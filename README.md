@@ -1,3 +1,21 @@
+  <p align="center">
+  <img src="https://s27389.pcdn.co/wp-content/uploads/2019/08/AdobeStock_244675452.jpeg" height="200">
+</p>
+<br>
+<p align="left"> 
+<img src="https://komarev.com/ghpvc/?username=OvinduWijethunge&amp;color=brightgreen" alt="watching_count">
+ </p>
+ <p align="center">
+<img src="https://img.shields.io/badge/Age-20-blue">
+  <img src="https://img.shields.io/badge/Focus-Web%20Development-brightgreen">
+  <img src="https://img.shields.io/badge/Lives-Philippines%20-success">
+  <img src="https://img.shields.io/badge/Languages-English%20%26%20Cebuano%20%26%20Tagalog%20%26%20Ilonggo-brightgreen">
+</p>
+<hr>
+<h1 align="center">Hi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">, I am Zentakt </h1>
+<h3 align="center">Web Developer | Dront-end Developer </h3>
+<p align="center">
+
 # 💫 About Me:
 🔭 I’m currently working on Personal Projects<br>🌱 I’m currently learning React/TS/JS<br>
 
